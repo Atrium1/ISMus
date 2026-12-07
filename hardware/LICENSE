@@ -1,0 +1,9 @@
+The ISMus hardware design files in this directory (schematics, PCB layouts,
+libraries, bills of materials and wiring diagrams) are licensed under the
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0).
+
+Full text: ../LICENSES/CERN-OHL-S-2.0.txt
+
+Source location: https://github.com/Atrium1/ISMus-One
+
+Copyright (C) 2026 The ISMus contributors

@@ -1,0 +1,24 @@
+ref,part,qty,supplier,url,price_try,price_date,notes
+U1,"LilyGO T-Display S3 (non-touch, ESP32-S3R8 16MB/8MB)",1,Motorobit,https://www.motorobit.com/t-display-s3-esp32-s3-19-st7789-tft-ekran-gelistirme-karti-lehimsiz,1497.60,2026-12-07,MCU + 1.9in display + LiPo charger
+U2,CC1101 433MHz SPI RF module,1,Trendyol (Robodunya),https://www.trendyol.com/robodunya/cc1101-433mhz-spi-kablosuz-rf-alici-verici-modulu-uzun-menzilli-wireless-transceiver-p-1199551371,261.00,2026-12-07,CC1101 #1
+U3,CC1101 module matched for 868MHz,1,TODO(verify),,450,2026-12-07,CC1101 #2; estimate incl. antenna; local 868MHz variant not confirmed
+ANT1,433MHz SMA antenna,1,TODO(verify),,75,2026-12-07,Estimate
+U4,PN532 NFC RFID module V3,1,Direnc.net,https://www.direnc.net/pn532-rfid-android-uyumlu-nfc-modul,302.46,2026-12-07,I2C mode
+U5,RDM6300 125kHz RFID reader,1,Robotistan,https://www.robotistan.com/rfid-nfc-okuyucular-ve-etiketler,187.85,2026-12-07,Power gated by MCP23017 GPB4
+U6,TSOP38238 IR receiver,1,Voltaj,https://www.voltaj.net/tsop38238-ir-alici-modulu-pmu648,46.67,2026-12-07,
+D1-D2,5mm 940nm 80mW IR LED (Vishay),2,Direnc.net,https://www.direnc.net/5mm-940nm-80mw-infrared-led,13.52,2026-12-07,Price per piece
+Q1,2N2222 transistor + resistors,1,TODO(verify),,20,2026-12-07,Estimate
+U7-U8,NRF24L01+ PA+LNA with SMA antenna,2,Robotistan,https://www.robotistan.com/nrf24l01-pa-lna-sma-anten-24ghz-kablosuz-haberlesme-modulu,161.56,2026-12-07,Price per piece
+U9,SX1262 LoRa module (Ai-Thinker RA-01SH-P),1,Egne,https://www.egne.com.tr/ra-01sh-p-sx1262-lora-kablosuz-modul,465.52,2026-12-07,SPI; check band variant (868MHz)
+U10,GY-NEO6MV2 GPS module,1,Robotistan,https://www.robotistan.com/gy-neo6mv2-gps-modulu-ucus-kontrol-sistem-gpsi,250.39,2026-12-07,Power gated by MCP23017 GPB3
+U11,Micro SD card module,1,Direnc.net,https://www.direnc.net/arduinos-module,30.60,2026-12-07,On Pro PCB a bare microSD socket may replace this
+SD1,16GB microSD card,1,TODO(verify),,150,2026-12-07,Estimate
+SW1,5-way joystick module,1,Direnc.net,https://www.direnc.net/arduino-uyumlu-5-yonlu-joystick-modulu-en,90.74,2026-12-07,
+U12,MCP23017 I2C GPIO expander,1,TODO(verify),,,,
+U13,74HC138 3-to-8 decoder,1,TODO(verify),,,,SPI chip selects
+U14,74HC4053 triple 2:1 analog switch,1,TODO(verify),,,,GDO0 and UART RX sharing
+U15,MAX17048 fuel gauge,1,TODO(verify),,,,Local availability not confirmed
+U16,3.3V regulator for radios,1,TODO(verify),,,,Part not chosen yet
+BT1,3.7V 3000mAh Li-Po,1,Direnc.net,https://www.direnc.net/li-po-pil,583.66,2026-12-07,Check for protection circuit and JST polarity
+PCB1,ISMus Pro PCB 2-layer (domestic fab),1,TODO(verify),,1750,2026-12-07,Estimate 1000-2500
+ENC,Resin printed enclosure,1,Local print service,,1100,2026-12-07,Estimate
