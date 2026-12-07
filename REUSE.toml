@@ -1,0 +1,32 @@
+version = 1
+SPDX-PackageName = "ISMus"
+SPDX-PackageSupplier = "The ISMus contributors"
+SPDX-PackageDownloadLocation = "https://github.com/Atrium1/ISMus-One"
+
+# Default precedence is "closest": an SPDX header inside a file wins over
+# these annotations. Files without headers are covered here.
+
+[[annotations]]
+path = ["*.md", "LICENSE", "docs/**"]
+SPDX-FileCopyrightText = "2026 The ISMus contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["assets/**"]
+SPDX-FileCopyrightText = "2026 The ISMus contributors"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["hardware/**", "enclosure/**"]
+SPDX-FileCopyrightText = "2026 The ISMus contributors"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+path = ["firmware/**", "tools/**"]
+SPDX-FileCopyrightText = "2026 The ISMus contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = [".github/**", ".gitignore", ".gitattributes", "REUSE.toml", ".markdownlint.yaml", ".lycheeignore", "mkdocs.yml"]
+SPDX-FileCopyrightText = "2026 The ISMus contributors"
+SPDX-License-Identifier = "CC0-1.0"

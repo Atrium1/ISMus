@@ -1,0 +1,31 @@
+# ESP-IDF
+firmware/build/
+firmware/build-*/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+firmware/dependencies.lock
+
+# Host tests
+firmware/tests/host/build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+
+# Fusion 360 / CAD temp
+*.f3d.bak
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

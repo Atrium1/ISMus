@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.png binary
+*.gif binary
+*.f3d binary
+*.step binary
+*.stp binary
+*.stl binary
+*.3mf binary
+*.bat text eol=crlf

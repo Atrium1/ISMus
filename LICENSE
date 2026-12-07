@@ -1,0 +1,17 @@
+ISMus is a multi-license project. Each part of the repository is covered by
+the license listed below. Full license texts are in the LICENSES/ directory.
+Per-file licensing information follows the REUSE specification
+(https://reuse.software/): SPDX headers in source files and REUSE.toml for
+files that cannot carry a header.
+
+  firmware/   EkoOS firmware          GPL-3.0-or-later
+  tools/      helper scripts           GPL-3.0-or-later
+  hardware/   schematics, PCB, BOM     CERN-OHL-S-2.0
+  enclosure/  case CAD and exports     CERN-OHL-S-2.0
+  assets/     Eko sprites, brand       CC-BY-SA-4.0
+  docs/       documentation            CC-BY-SA-4.0
+  *.md (root) project documentation    CC-BY-SA-4.0
+
+Third-party components keep their own licenses; see firmware/THIRD_PARTY.md.
+
+Copyright (C) 2026 The ISMus contributors
