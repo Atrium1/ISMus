@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an EkoOS app, a hardware change or a docs improvement
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [EkoOS, Hardware, Enclosure, Eko assets, Docs]
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Policy
+      options:
+        - label: This is not a jammer, deauth or brute-force feature (see SECURITY.md).
+          required: true

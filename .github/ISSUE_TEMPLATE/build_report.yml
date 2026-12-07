@@ -1,0 +1,22 @@
+name: Build report
+description: Share your ISMus build, part substitutions or problems
+labels: [build-report]
+body:
+  - type: dropdown
+    id: board
+    attributes:
+      label: Board
+      options: [ISMus One, ISMus Pro]
+    validations:
+      required: true
+  - type: textarea
+    id: parts
+    attributes:
+      label: Parts and suppliers used
+      description: Note any substitutions and the date you bought them.
+  - type: textarea
+    id: result
+    attributes:
+      label: What works and what does not
+    validations:
+      required: true

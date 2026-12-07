@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in EkoOS, the hardware or the docs does not work
+labels: [bug]
+body:
+  - type: dropdown
+    id: board
+    attributes:
+      label: Board
+      options: [ISMus One, ISMus Pro, Not hardware related]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: EkoOS version or commit
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include what you expected and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console log
+      render: text
+  - type: checkboxes
+    id: legal
+    attributes:
+      label: Responsible use
+      options:
+        - label: This report does not involve devices I do not own or am not authorized to test.
+          required: true

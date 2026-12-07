@@ -1,0 +1,56 @@
+name: Hardware
+
+on:
+  push:
+    branches: [main]
+    paths: ["hardware/**", "tools/bom_check.py", ".github/workflows/hardware.yml"]
+  pull_request:
+    paths: ["hardware/**", "tools/bom_check.py", ".github/workflows/hardware.yml"]
+
+jobs:
+  bom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/bom_check.py
+
+  kicad:
+    runs-on: ubuntu-latest
+    container: kicad/kicad:8.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find KiCad projects
+        id: find
+        shell: bash
+        run: |
+          projects=$(find hardware -name '*.kicad_pro' | tr '\n' ' ')
+          echo "projects=$projects" >> "$GITHUB_OUTPUT"
+          if [ -z "$projects" ]; then echo "No KiCad projects yet, skipping."; fi
+      - name: ERC, DRC and exports
+        if: steps.find.outputs.projects != ''
+        shell: bash
+        run: |
+          set -e
+          for pro in ${{ steps.find.outputs.projects }}; do
+            dir=$(dirname "$pro")
+            name=$(basename "$pro" .kicad_pro)
+            out="$dir/fab"
+            mkdir -p "$out/gerbers"
+            if [ -f "$dir/$name.kicad_sch" ]; then
+              kicad-cli sch erc --exit-code-violations -o "$out/erc.rpt" "$dir/$name.kicad_sch"
+              kicad-cli sch export pdf -o "$out/$name-schematic.pdf" "$dir/$name.kicad_sch"
+            fi
+            if [ -f "$dir/$name.kicad_pcb" ]; then
+              kicad-cli pcb drc --exit-code-violations -o "$out/drc.rpt" "$dir/$name.kicad_pcb"
+              kicad-cli pcb export gerbers -o "$out/gerbers/" "$dir/$name.kicad_pcb"
+              kicad-cli pcb export drill -o "$out/gerbers/" "$dir/$name.kicad_pcb"
+            fi
+          done
+      - uses: actions/upload-artifact@v4
+        if: steps.find.outputs.projects != ''
+        with:
+          name: hardware-fab
+          path: hardware/**/fab/

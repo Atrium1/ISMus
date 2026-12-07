@@ -1,0 +1,31 @@
+name: Enclosure
+
+on:
+  push:
+    branches: [main]
+    paths: ["enclosure/**", ".github/workflows/enclosure.yml"]
+  pull_request:
+    paths: ["enclosure/**", ".github/workflows/enclosure.yml"]
+
+jobs:
+  exports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every .f3d has STEP and STL exports
+        shell: bash
+        run: |
+          status=0
+          while IFS= read -r f3d; do
+            variant_dir=$(dirname "$(dirname "$f3d")")
+            name=$(basename "$f3d" .f3d)
+            if ! ls "$variant_dir/exports/step/$name".st*p >/dev/null 2>&1; then
+              echo "::error file=$f3d::missing STEP export in $variant_dir/exports/step/"
+              status=1
+            fi
+            if ! ls "$variant_dir"/exports/stl/*.stl >/dev/null 2>&1; then
+              echo "::error file=$f3d::missing STL exports in $variant_dir/exports/stl/"
+              status=1
+            fi
+          done < <(find enclosure -name '*.f3d')
+          exit $status
