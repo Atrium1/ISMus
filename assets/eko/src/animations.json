@@ -1,0 +1,25 @@
+{
+  "width": 24,
+  "height": 16,
+  "scale": 4,
+  "background": "#101018",
+  "palette": {
+    ".": null,
+    "K": "#1b1029",
+    "P": "#7d3c98",
+    "L": "#bb8fce",
+    "W": "#ffffff",
+    "C": "#5dade2",
+    "R": "#e74c3c",
+    "G": "#2ecc71",
+    "Y": "#f4d03f"
+  },
+  "animations": [
+    { "state": "idle", "frame_ms": 500 },
+    { "state": "rx", "frame_ms": 250 },
+    { "state": "tx", "frame_ms": 200 },
+    { "state": "success", "frame_ms": 250 },
+    { "state": "low_battery", "frame_ms": 700 },
+    { "state": "gps", "frame_ms": 400 }
+  ]
+}
