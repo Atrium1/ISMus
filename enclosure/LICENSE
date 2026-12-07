@@ -1,0 +1,13 @@
+The ISMus enclosure design files in this directory (Fusion 360 sources,
+STEP, STL and 3MF exports, print profiles) are licensed under the CERN Open
+Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0).
+
+For the purpose of the licence, the "Source" is the Fusion 360 .f3d file
+together with its STEP export. The STEP file allows modification without
+proprietary software.
+
+Full text: ../LICENSES/CERN-OHL-S-2.0.txt
+
+Source location: https://github.com/Atrium1/ISMus-One
+
+Copyright (C) 2026 The ISMus contributors
