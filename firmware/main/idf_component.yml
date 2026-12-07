@@ -1,0 +1,4 @@
+dependencies:
+  idf: ">=5.4"
+  lvgl/lvgl:
+    version: "~9.2.2"
