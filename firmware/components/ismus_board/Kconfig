@@ -1,0 +1,16 @@
+menu "ISMus board"
+
+    choice ISMUS_BOARD
+        prompt "Target board"
+        default ISMUS_BOARD_ONE
+        help
+            Selects the pin map and the hardware present on the device.
+
+        config ISMUS_BOARD_ONE
+            bool "ISMus One"
+
+        config ISMUS_BOARD_PRO
+            bool "ISMus Pro"
+    endchoice
+
+endmenu
