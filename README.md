@@ -8,8 +8,6 @@ world around you: sub-GHz remotes, NFC and 125 kHz RFID tags, infrared and
 Inspired by Flipper Zero. Everything here is our own work and fully open:
 schematics, PCB, bill of materials, firmware, enclosure, artwork and docs.
 
-> **About the repository name:** this repository is called `ISMus-One`, but it
-> hosts the **whole ISMus family**: both **ISMus One** and **ISMus Pro**.
 
 [Türkçe README](README.tr.md)
 
